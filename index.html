@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmed Command Center</title>
+  <meta name="description" content="Personal study, exams, CGPA, cyber security, programming, projects, and CV dashboard.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="التنقل الرئيسي">
+      <div class="brand">
+        <span class="brand-mark">AC</span>
+        <div>
+          <strong>Ahmed Center</strong>
+          <small>Finals · Cyber · Code</small>
+        </div>
+      </div>
+
+      <nav class="nav" id="mainNav">
+        <button class="nav-btn active" data-route="dashboard" type="button"><span>الرئيسية</span></button>
+        <button class="nav-btn" data-route="plan" type="button"><span>الخطة</span></button>
+        <button class="nav-btn" data-route="subjects" type="button"><span>المواد</span></button>
+        <button class="nav-btn" data-route="cgpa" type="button"><span>CGPA</span></button>
+        <button class="nav-btn" data-route="code" type="button"><span>تحديات البرمجة</span></button>
+        <button class="nav-btn" data-route="cyber" type="button"><span>Cyber</span></button>
+        <button class="nav-btn" data-route="focus" type="button"><span>To-do وتركيز</span></button>
+        <button class="nav-btn" data-route="projects" type="button"><span>المشاريع</span></button>
+        <button class="nav-btn" data-route="cv" type="button"><span>CV</span></button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a class="ghost-link" href="ds-guide.html" target="_blank" rel="noreferrer">دليل Data Structures الكامل</a>
+        <button class="quiet-btn" data-action="export-data" type="button">تصدير البيانات</button>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">من 14 مايو 2026 إلى نهاية الفاينلز</p>
+          <h1 id="pageTitle">لوحة التحكم</h1>
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn" data-action="reset-demo" type="button" title="استرجاع الداتا الأساسية">↺</button>
+          <button class="primary-btn" data-route="focus" type="button">ابدأ بلوك مذاكرة</button>
+        </div>
+      </header>
+
+      <main id="app" class="content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
